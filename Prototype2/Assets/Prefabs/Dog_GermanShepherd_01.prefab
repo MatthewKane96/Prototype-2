@@ -1774,6 +1774,7 @@ GameObject:
   - component: {fileID: 604116708754444046}
   - component: {fileID: 3871691157922643022}
   - component: {fileID: 5296306910999192210}
+  - component: {fileID: -4705238251395995596}
   m_Layer: 0
   m_Name: Dog_GermanShepherd_01
   m_TagString: Untagged
@@ -1867,7 +1868,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2704048057d6b9489359ff19b9f58a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 15
+  speed: 10
+--- !u!114 &-4705238251395995596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3181709985603584699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebfad579a9843cb4dbe89d90269f1339, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &3264896028345733460
 GameObject:
   m_ObjectHideFlags: 0

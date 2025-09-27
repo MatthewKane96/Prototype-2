@@ -1843,6 +1843,8 @@ GameObject:
   - component: {fileID: 178228236949189524}
   - component: {fileID: 1377423750246676435}
   - component: {fileID: 1268995907065213177}
+  - component: {fileID: 2788866138540294718}
+  - component: {fileID: 1239849606119130891}
   m_Layer: 0
   m_Name: Dog_Pug_01
   m_TagString: Untagged
@@ -1937,6 +1939,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 5
+--- !u!114 &2788866138540294718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2464078149379960319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebfad579a9843cb4dbe89d90269f1339, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1239849606119130891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2464078149379960319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebfad579a9843cb4dbe89d90269f1339, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2590933338597960283
 GameObject:
   m_ObjectHideFlags: 0
